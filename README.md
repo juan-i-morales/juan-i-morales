@@ -1,6 +1,6 @@
 # Juan Ignacio Morales
 
-Microelectronics researcher. Currently a postdoctoral researcher at IMSE-CSIC (Seville, Spain), on leave from [IIIE (CONICET-UNS)](URL-actual-del-IIIE), Argentina.
+Microelectronics researcher. Currently a postdoctoral researcher at [IMSE-CSIC](https://www.imse-cnm.csic.es/es/) (Seville, Spain), on leave from [IIIE (CONICET-UNS)](https://iiie.conicet.gov.ar/), Argentina.
 
 Working on **neuromorphic systems based on ferroelectric devices**, **all-digital RF transmitters** and **high-resolution PWM architectures** — mostly in CMOS and FPGA. Recently completed the design of custom blocks in 28 nm.
 
@@ -23,4 +23,4 @@ Working on **neuromorphic systems based on ferroelectric devices**, **all-digita
 
 ## Contact
 
-🌐 [Website](https://juan-i-morales.github.io/) · [LinkedIn](URL-actual) · [ORCID](https://orcid.org/0000-0002-0642-4053)
+🌐 [Website](https://juan-i-morales.github.io/) · [LinkedIn](URL-actual-de-LinkedIn) · [ORCID](https://orcid.org/0000-0002-0642-4053)
