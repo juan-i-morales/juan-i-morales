@@ -1,6 +1,6 @@
 # Juan Ignacio Morales
 
-Microelectronics researcher. Currently a postdoctoral researcher at [IMSE-CSIC](https://www.imse-cnm.csic.es/es/) (Seville, Spain), on leave from [IIIE (CONICET-UNS)](https://iiie.conicet.gov.ar/), Argentina.
+Microelectronics researcher. Currently a postdoctoral researcher at [IMSE-CNM](https://www.imse-cnm.csic.es/es/) (CSIC-Universidad de Sevilla, Spain), on leave from [IIIE (CONICET-UNS)](https://iiie.conicet.gov.ar/), Argentina.
 
 Working on **neuromorphic systems based on ferroelectric devices**, **all-digital RF transmitters** and **high-resolution PWM architectures** — mostly in CMOS and FPGA. Recently completed the design of custom blocks in 28 nm.
 
@@ -19,8 +19,8 @@ Working on **neuromorphic systems based on ferroelectric devices**, **all-digita
 - **[2022]** [A Distortion-Free All-Digital Transmitter Based on Noise-Shaped PWM](https://doi.org/10.1109/TCSI.2022.3222939) — IEEE TCAS-I
 - **[2021]** [Low Power 18-Bit PWM With 41 ps Resolution in 130-nm CMOS](https://doi.org/10.1109/TCSII.2021.3115957) — IEEE TCAS-II
 
-→ Full list on [Google Scholar](URL-actual-de-Scholar) and [ORCID](https://orcid.org/0000-0002-0642-4053)
+→ Full list on [Google Scholar](https://scholar.google.es/citations?user=z3D0sVUAAAAJ&hl=es) and [ORCID](https://orcid.org/0000-0002-0642-4053)
 
 ## Contact
 
-🌐 [Website](https://juan-i-morales.github.io/) · [LinkedIn](URL-actual-de-LinkedIn) · [ORCID](https://orcid.org/0000-0002-0642-4053)
+🌐 [Website](https://juan-i-morales.github.io/) · [LinkedIn](https://www.linkedin.com/in/jimorales) · [ORCID](https://orcid.org/0000-0002-0642-4053)
