@@ -12,6 +12,13 @@ Working on **neuromorphic systems based on ferroelectric devices**, **all-digita
 - Low-power integrated circuit design
 - FPGA-based signal processing
 
+## Open-Source Projects
+
+* **[ParamFIR](https://github.com/juan-i-morales/ParamFIR)**: Parameterized FIR filters in Verilog with Python coefficient design, from a basic 4-tap example to a ×16 LTE interpolation chain. Checked bit by bit against Python models.
+* **[ParamCIC](https://github.com/juan-i-morales/ParamCIC)**: CIC interpolator and decimator in Verilog with FIR droop compensation. Register growth, design trade-offs and bit-exact verification.
+
+Didactic projects for the ZC706 board, verified in simulation and implemented with Vivado.
+
 ## Selected Publications
 
 - **[2026]** [Analysis and electrical modelling of dual-port antenna for outphasing power combining](https://onlinelibrary.wiley.com/doi/10.1002/cta.4598) — Int. J. Circuit Theory and Applications
